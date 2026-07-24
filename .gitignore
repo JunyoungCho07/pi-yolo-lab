@@ -7,13 +7,17 @@ steps/out/*
 # 이유: (1) QR로 폰에서 클론하는 학생이 6MB를 받을 이유가 없다
 #       (2) 가중치는 SETUP.md의 다운로드 절차로 재현 가능하다
 #       (3) 재현 단위는 파일이 아니라 절차다 (CLAUDE.md §14)
-models/*.pt
-models/*.onnx
+# ⚠️ 앞에 `**/` 가 반드시 붙어야 한다.
+# 슬래시가 들어간 패턴은 레포 루트에 고정(anchored)되므로 `models/*.pt` 는
+# `steps/models/yolov8n.pt` 를 무시하지 않는다. 그런데 README 와 NEXT 는
+# 학생에게 모델을 `steps/models/` 안에 넣으라고 지시한다.
+**/models/*.pt
+**/models/*.onnx
 
 # 카메라 없는 팀용 대체 영상 — 역시 바이너리라 커밋하지 않는다.
 # 녹화 규격과 제작 절차는 clips/README.md 에 있다 (파일이 아니라 절차가 재현 단위다).
-clips/*.mp4
-clips/*.mov
+**/clips/*.mp4
+**/clips/*.mov
 
 # 06_playground.py 가 직전 실행 결과를 비교하려고 남기는 상태 파일
 steps/out/.last_run.json

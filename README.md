@@ -28,7 +28,7 @@ TODO(최우선): 완성 데모 GIF 를 assets/demo.gif 로 넣고 아래 줄의 
 | 02 | `python3 02_detect.py` | `찾은 물체:` 아래에 이름·숫자 목록 + `out/detected.jpg` (상자가 그려진 사진) |
 | 03 | `python3 03_stream.py` | 카메라 창이 뜨고 터미널에 `FPS 1.8` 같은 줄이 계속 올라감 *(보너스, 건너뛰어도 됨)* |
 | 04 | `python3 04_trigger_naive.py` | `cell phone 발견! 지금까지 저장한 사진: 1장` 이 계속 올라가고 `out/hit_0001.jpg` 부터 쌓임 |
-| 05 | `python3 05_trigger_edge.py` | **아직 없는 파일입니다. 수업 시간에 함께 만듭니다.** 빈칸이 있는 파일은 이거 하나뿐입니다 |
+| 05 | `python3 05_trigger.py` | **아직 없는 파일입니다. 수업 시간에 함께 만듭니다.** 빈칸이 있는 파일은 이거 하나뿐입니다 |
 | 06 | `python3 06_playground.py` | `지금 설정:` 과 `직전 실행과 비교 (왼쪽이 직전, 오른쪽이 지금):` + `out/playground.jpg` |
 
 - 03, 04, 05 는 **`Ctrl+C`** 로 멈춥니다.
@@ -110,7 +110,7 @@ pi-yolo-lab/
 
 `steps/` 의 내용물이 파이의 `~/lab/` 과 같기 때문에 `config.py` 가 레포 맨 위가 아니라 `steps/` 안에 있습니다 — 학생은 `~/lab` 에서 `python3 02_detect.py` 를 치고, 그때 `import config` 가 성공하려면 `config.py` 가 스크립트와 같은 폴더에 있어야 하기 때문입니다.
 
-⏳ 표시는 아직 만들어지지 않은 것입니다. `05_trigger_edge.py` 는 여러분이 직접 채우는 유일한 파일이고,
+⏳ 표시는 아직 만들어지지 않은 것입니다. `05_trigger.py` 는 여러분이 직접 채우는 유일한 파일이고,
 힌트와 데모 GIF 는 그 파일이 확정된 뒤에 만들어집니다.
 
 ---
@@ -118,8 +118,9 @@ pi-yolo-lab/
 ## 다음에 뭘 해볼까
 
 `TARGET` 을 다른 물건으로 바꾸는 것부터, 반응을 LED 말고 다른 걸로 바꾸는 것까지.
+집에서 혼자 다시 켰을 때 열어 볼 문서입니다. 프로젝트 3개와 FAQ, 그리고 **파이가 없어도 되는 방법**이 들어 있습니다.
 
-→ **[docs/NEXT.md](docs/NEXT.md)** ⏳
+→ **[docs/NEXT.md](docs/NEXT.md)**
 
 ---
 
