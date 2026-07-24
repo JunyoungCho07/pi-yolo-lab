@@ -27,7 +27,7 @@ TODO(최우선): 완성 데모 GIF 를 assets/demo.gif 로 넣고 아래 줄의 
 | 01 | `python3 01_camera.py` | `out/shot.jpg` 사진 1장 생성 + `사진 크기 (세로, 가로, 색): (480, 640, 3)` |
 | 02 | `python3 02_detect.py` | `찾은 물체:` 아래에 이름·숫자 목록 + `out/detected.jpg` (상자가 그려진 사진) |
 | 03 | `python3 03_stream.py` | 카메라 창이 뜨고 터미널에 `FPS 1.8` 같은 줄이 계속 올라감 *(보너스, 건너뛰어도 됨)* |
-| 04 | `python3 04_trigger_naive.py` | `cell phone 발견! 지금까지 저장한 사진: 1장` 이 계속 올라가고 `out/hit_0001.jpg` 부터 쌓임 |
+| 04 | `python3 04_trigger_naive.py` | `cell phone 발견! 지금까지 저장한 사진: 1장` 이 계속 올라가고 `out/` 에 `hit_` 로 시작하는 사진이 쌓임 |
 | 05 | `python3 05_trigger.py` | **아직 없는 파일입니다. 수업 시간에 함께 만듭니다.** 빈칸이 있는 파일은 이거 하나뿐입니다 |
 | 06 | `python3 06_playground.py` | `지금 설정:` 과 `직전 실행과 비교 (왼쪽이 직전, 오른쪽이 지금):` + `out/playground.jpg` |
 
@@ -78,7 +78,9 @@ python3 02_detect.py
 에러가 나면 원래 내용이 먼저 나오고, 그 아래에 `확인해 볼 명령:` 이 붙습니다. 그 명령을 그대로 쳐보면 됩니다.
 
 증상 → 원인 → 조치 표: **[docs/TROUBLESHOOT.md](docs/TROUBLESHOOT.md)**
-`05` 에서 막혔을 때 (정답 대신 힌트가 단계별로 있습니다): **[docs/HINTS.md](docs/HINTS.md)** ⏳
+
+`05` 에서 막혔을 때는 **수업 시간에 종이로 힌트를 한 장씩 나눠 줍니다.** 레포에는 없습니다.
+그래도 안 풀리면 손을 드세요 — 그 자리가 강사가 붙으라고 만들어 둔 자리입니다.
 
 ---
 
@@ -104,7 +106,7 @@ pi-yolo-lab/
 ├─ setup/                  SETUP.md 환경 재현 절차 · verify.sh 점검 · requirements
 ├─ docs/                   HANDOUT.md 유인물 · TROUBLESHOOT.md 고장 표
 │                          COCO80.md 인식 가능한 80가지 · NEXT.md 다음 단계
-│                          RESTORE.md 원복 · HINTS.md ⏳
+│                          RESTORE.md 원복 · (그 밖에 강사용 문서 몇 개)
 └─ assets/demo.gif         ⏳ 데모 GIF
 ```
 
