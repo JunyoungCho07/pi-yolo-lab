@@ -1,0 +1,29 @@
+# 실행 산출물 — 학생이 만드는 사진은 레포에 올라가지 않는다.
+# 04_trigger_naive.py 는 의도적으로 수백~수천 장을 만든다. 반드시 무시해야 한다.
+steps/out/*
+!steps/out/.gitkeep
+
+# 모델 가중치 — 바이너리는 커밋하지 않는다.
+# 이유: (1) QR로 폰에서 클론하는 학생이 6MB를 받을 이유가 없다
+#       (2) 가중치는 SETUP.md의 다운로드 절차로 재현 가능하다
+#       (3) 재현 단위는 파일이 아니라 절차다 (CLAUDE.md §14)
+models/*.pt
+models/*.onnx
+
+# 카메라 없는 팀용 대체 영상 — 역시 바이너리라 커밋하지 않는다.
+# 녹화 규격과 제작 절차는 clips/README.md 에 있다 (파일이 아니라 절차가 재현 단위다).
+clips/*.mp4
+clips/*.mov
+
+# 06_playground.py 가 직전 실행 결과를 비교하려고 남기는 상태 파일
+steps/out/.last_run.json
+
+# 파이썬
+__pycache__/
+*.py[cod]
+
+# macOS / 편집기 (레포는 macOS에서 작성되고 Pi에서 실행된다)
+.DS_Store
+*.swp
+.vscode/
+.idea/
