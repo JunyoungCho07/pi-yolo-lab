@@ -101,7 +101,6 @@ pi-yolo-lab/
 │  ├─ lab.py               번호 파일들이 같이 쓰는 도구
 │  ├─ models/yolov8n.pt    모델 파일 (레포엔 없음, 직접 받아 넣기)
 │  └─ out/                 만든 사진이 쌓이는 곳
-├─ clips/                  카메라 없는 팀용 대체 영상 (규격은 clips/README.md)
 ├─ setup/                  SETUP.md 환경 재현 절차 · verify.sh 점검 · requirements
 ├─ docs/                   HANDOUT.md 유인물 · TROUBLESHOOT.md 고장 표
 │                          COCO80.md 인식 가능한 80가지 · NEXT.md 다음 단계
